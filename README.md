@@ -125,6 +125,8 @@ CyreneNameRoller-Docs/
 - **Bun 1.3.14**: 包管理器
 - **swarm-cursors-vue**: 可选的客户端指针特效。文档偏好与点名器应用分开保存；指针默认开启，绘制音效默认关闭，系统减少动态时跳过。
 
+首次直达文章（包括带小节锚点的地址）、切换文章或改变查询参数时会绘制。同一篇文章内滚动、点目录、前进或后退只改变 `#小节` 时，不重新绘制；定位和历史记录仍由 VuePress 处理。可运行 `bun test tests/docDrawingRouter.test.ts` 验证这个区别。
+
 ## 📮 反馈与支持
 
 - 提交 Issue: [GitHub Issues](https://github.com/Cyrene2008/CyreneNameRoller-Docs/issues)

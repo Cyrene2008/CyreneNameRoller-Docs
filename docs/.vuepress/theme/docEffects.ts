@@ -1,6 +1,7 @@
 import { reactive, watch } from 'vue'
 import type { Router } from 'vue-router'
 import type { SwarmCursorsCore } from 'swarm-cursors-vue'
+import { docDrawingRouter } from './docDrawingRouter'
 
 const key = 'cyrene-name-roller-docs:appearance:v1'
 export const docEffects = reactive({ pointer: true, sound: false, reduced: false })
@@ -48,7 +49,7 @@ export function setupDocEffects(router: Router) {
       if (token !== generation) return
       router.currentRoute.value.meta.swarmCursors = { sound: docEffects.sound }
       core = createSwarmCursors({
-        router, auto: true, autoOnRoute: true, autoDelay: 180, routeDelay: 100,
+        router: docDrawingRouter(router), auto: true, autoOnRoute: true, autoDelay: 180, routeDelay: 100,
         button: false, hud: false, sound: docEffects.sound, companion: true, companionMode: 'replace',
         accent: 'var(--vp-c-brand-1)', accentDark: 'var(--vp-c-brand-2)',
         colors: ['var(--vp-c-brand-1)', 'var(--vp-c-brand-2)', 'var(--vp-c-brand-3)'],

@@ -5,7 +5,7 @@
     "": {
       "name": "CyrenesNameRoller-Docs",
       "dependencies": {
-        "swarm-cursors-vue": "https://codeload.github.com/Cyrene2008/swarm-cursors-vue/tar.gz/1cac10e8470f93d64cbabc4af7882cad1cf3f764",
+        "swarm-cursors-vue": "https://codeload.github.com/Cyrene2008/swarm-cursors-vue/tar.gz/c0775f5b21927c0b93c9029fa1923d17aa0daa1a",
         "vuepress-plugin-giscus": "2.0.0-alpha.2",
       },
       "devDependencies": {
@@ -875,7 +875,7 @@
 
     "supports-color": ["supports-color@7.2.0", "https://registry.npmmirror.com/supports-color/-/supports-color-7.2.0.tgz", { "dependencies": { "has-flag": "^4.0.0" } }, "sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw=="],
 
-    "swarm-cursors-vue": ["swarm-cursors-vue@https://codeload.github.com/Cyrene2008/swarm-cursors-vue/tar.gz/1cac10e8470f93d64cbabc4af7882cad1cf3f764", { "peerDependencies": { "vue": "^3.0.0" } }, "sha512-rToOfCls7EvmEN2o5LPPPDBidJotQy8Z+iInhv2wh/VfiB/sU+Zq9lZ+eJ1/uTCpcp4BLmFn5bBI0Kyqt0O+Wg=="],
+    "swarm-cursors-vue": ["swarm-cursors-vue@https://codeload.github.com/Cyrene2008/swarm-cursors-vue/tar.gz/c0775f5b21927c0b93c9029fa1923d17aa0daa1a", { "peerDependencies": { "vue": "^3.0.0" } }, "sha512-a4qgM+edtujnaF0NF7U7M+Y6SRDlT6cF3bPt5m17nEHoaEN4Dz3VzQlFA1aYBj8mX1l8h6YQQf0fw25ICf31hQ=="],
 
     "synckit": ["synckit@0.11.13", "https://registry.npmmirror.com/synckit/-/synckit-0.11.13.tgz", { "dependencies": { "@pkgr/core": "^0.3.6" } }, "sha512-eNRKgb3z66Yp3D2CixVujOUvXLFUTij/zVnV8KRyvFdQwpz7I5DS8UfRkTeLzb64u+dkzDSdelE24izu+zSSUg=="],
 

@@ -35,7 +35,7 @@
     "vuepress-theme-plume": "1.0.0-rc.190"
   },
   "dependencies": {
-    "swarm-cursors-vue": "https://codeload.github.com/Cyrene2008/swarm-cursors-vue/tar.gz/1cac10e8470f93d64cbabc4af7882cad1cf3f764",
+    "swarm-cursors-vue": "https://codeload.github.com/Cyrene2008/swarm-cursors-vue/tar.gz/c0775f5b21927c0b93c9029fa1923d17aa0daa1a",
     "vuepress-plugin-giscus": "2.0.0-alpha.2"
   }
 }
