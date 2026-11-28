@@ -1,7 +1,7 @@
 {
   "name": "CyrenesNameRoller-Docs",
   "version": "1.0.0",
-  "description": "Documentation for Cyrene's Name Roller - Random Name Picker Desktop App",
+  "description": "Official website for Cyrene's Name Roller, with downloads, classroom guides and notes on how the app works.",
   "type": "module",
   "scripts": {
     "docs:dev": "vuepress dev docs",

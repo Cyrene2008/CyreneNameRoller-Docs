@@ -1,6 +1,6 @@
 import { defineNavbarConfig } from 'vuepress-theme-plume'
 
-const release = 'https://github.com/StarCyrene/CyreneNameRoller/releases/tag/v26.3.0'
+const release = 'https://github.com/StarCyrene/CyreneNameRoller/releases/latest'
 
 export const zhNavbar = defineNavbarConfig([
   { text: '使用指南', items: [
@@ -11,8 +11,9 @@ export const zhNavbar = defineNavbarConfig([
     { text: '名单、数据与备份', link: '/doc/settings/advanced' },
     { text: '贡献指南', link: '/doc/resources/contribute' },
   ] },
+  { text: '技术拆解', link: '/doc/technology/' },
   { text: '常见问题', link: '/faq/' },
-  { text: '下载 v26.3.0', link: release },
+  { text: '下载', link: release },
 ])
 
 export const enNavbar = defineNavbarConfig([
@@ -24,6 +25,7 @@ export const enNavbar = defineNavbarConfig([
     { text: 'Lists and backups', link: '/en/doc/settings/advanced' },
     { text: 'Contributing', link: '/en/doc/resources/contribute' },
   ] },
+  { text: 'How it works', link: '/en/doc/technology/' },
   { text: 'FAQ', link: '/en/faq/' },
-  { text: 'Download v26.3.0', link: release },
+  { text: 'Download', link: release },
 ])

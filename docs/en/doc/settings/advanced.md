@@ -14,7 +14,7 @@ Export the roster as CSV or JSON in list management. To preserve member identiti
 2. On the source device, export the data and copy the backup somewhere safe. If the destination already holds data, export that data before restoring.
 3. Choose **Import** on the destination and check the warning before confirming. A full restore replaces the current dataset rather than appending to it. Check the active roster, groups, past draws and prize stock afterwards.
 
-Tauri stores data in the system application-data directory. The web app uses browser-local storage for the current site. Clearing site data, changing profiles or switching domains can make a roster disappear from view. An installer or translation cache is not a roster backup.
+Tauri stores its data in `data/cyrene-data.cyrene` under the program’s installation directory. The web app uses browser storage for the current site. The two do not sync automatically. Clearing site data, changing browser profiles or switching domains can make a roster disappear from view. Use the export steps above before moving devices. See [how the two editions store rosters](/en/doc/technology/).
 
 ## Extensions and records
 

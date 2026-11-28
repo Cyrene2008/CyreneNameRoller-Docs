@@ -19,7 +19,10 @@ function guideSidebar(en: boolean) {
       item(en ? 'Settings and appearance' : '基本设置与外观', 'settings/basic'),
       item(en ? 'Lists and backups' : '名单、数据与备份', 'settings/advanced'),
     ] },
-    { text: en ? 'Resources' : '资源', items: [item(en ? 'Contributing' : '贡献指南', 'resources/contribute')] },
+    { text: en ? 'Development' : '开发', items: [
+      item(en ? 'How it works' : '技术拆解', 'technology/'),
+      item(en ? 'Contributing' : '贡献指南', 'resources/contribute'),
+    ] },
   ] }
 }
 
@@ -29,7 +32,7 @@ export default defineThemeConfig({
   appearance: true,
 
   social: [
-    { icon: 'github', link: 'https://github.com/Cyrene2008/CyreneNameRoller-Docs' },
+    { icon: 'github', link: 'https://github.com/StarCyrene/CyreneNameRoller' },
     { icon: 'bilibili', link: 'https://space.bilibili.com/1203736702' }
   ],
   navbarSocialInclude: ['github', 'STCN', 'bilibili', 'qq'],

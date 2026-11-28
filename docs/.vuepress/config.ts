@@ -10,7 +10,7 @@ export default defineUserConfig({
   base: '/',
   lang: 'zh-CN',
   title: 'Cyreneの随机点名器',
-  description: '随机点名器使用指南：八种课堂工具、奖品抽奖、名单管理和桌面版下载。',
+  description: 'Cyreneの随机点名器帮助老师在课堂上抽选学生、按座位提问、临时分组和抽奖。可在浏览器中使用，也可下载 Windows 或 Linux 桌面版。',
 
   head: [
     ['link', { rel: 'icon', type: 'image/png', href: '/images/Cyrene.png' }],
@@ -32,12 +32,12 @@ export default defineUserConfig({
     '/': {
       lang: 'zh-CN',
       title: 'Cyreneの随机点名器',
-      description: '随机点名器使用指南：八种课堂工具、奖品抽奖、名单管理和桌面版下载。',
+      description: 'Cyreneの随机点名器帮助老师在课堂上抽选学生、按座位提问、临时分组和抽奖。可在浏览器中使用，也可下载 Windows 或 Linux 桌面版。',
     },
     '/en/': {
       lang: 'en-US',
       title: 'Cyrene\'s Name Roller',
-      description: 'Use eight classroom tools, manage rosters and run prize draws in the desktop or web app.',
+      description: "Use Cyrene's Name Roller to pick students, call on a seat, form discussion groups and draw prizes. Open it in your browser or download the Windows or Linux app.",
     },
   },
 

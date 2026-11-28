@@ -1,10 +1,15 @@
-# CyreneNameRoller-Docs
+# Cyreneの随机点名器 · Cyrene's Name Roller
 
-CyreneNameRoller 官方文档站点，基于 [VuePress](https://vuepress.vuejs.org/) 和 [vuepress-theme-plume](https://github.com/pengzhanbo/vuepress-theme-plume) 构建。
+这是点名器的中英文官方网站源码。老师可以用点名器抽选发言的学生、按座位提问、临时分组，也可以为班会准备奖品和抽奖。网站提供桌面下载、网页版入口、使用指南和技术拆解。
+
+- [官方网站](https://点名器.昔涟.cn/) · [English site](https://点名器.昔涟.cn/en/)
+- [下载桌面版](https://github.com/StarCyrene/CyreneNameRoller/releases/latest) · [打开网页版](https://xn--web-t33et1i480d.xn--8hvv1o.cn/)
+- [使用指南](https://点名器.昔涟.cn/doc/guide/start) · [技术拆解](https://点名器.昔涟.cn/doc/technology/)
+- [应用源码](https://github.com/StarCyrene/CyreneNameRoller) · [网站问题反馈](https://github.com/Cyrene2008/CyreneNameRoller-Docs/issues)
 
 ## 📄 许可证
 
-文档正文采用 **CC BY-NC-SA 4.0**（署名-非商业性使用-相同方式共享 4.0 国际）许可证。第三方组件保留其各自的署名和条款；文档站会从锁定的指针依赖生成 `/notices/swarm-cursors.txt`，随站点一同分发。
+网站文字采用 **CC BY-NC-SA 4.0**（署名-非商业性使用-相同方式共享 4.0 国际）许可证。第三方组件保留其各自的署名和条款；构建时会从锁定的指针依赖生成 `/notices/swarm-cursors.txt`，随网站分发。
 
 ### 许可证说明
 
@@ -16,13 +21,7 @@ CyreneNameRoller 官方文档站点，基于 [VuePress](https://vuepress.vuejs.o
 
 详见 [LICENSE](./LICENSE) 文件。
 
-## 🌐 在线文档
-
-- **中文文档**: [https://点名器.昔涟.cn](https://点名器.昔涟.cn)
-- **English**: [点名器.昔涟.cn/en/](https://点名器.昔涟.cn/en/)
-- **GitHub**: [https://github.com/Cyrene2008/CyreneNameRoller-Docs](https://github.com/Cyrene2008/CyreneNameRoller-Docs)
-
-## 🚀 快速开始
+## 🚀 本地运行网站
 
 ### 安装依赖
 
@@ -62,6 +61,7 @@ CyreneNameRoller-Docs/
 │   │   └── client.ts      # 客户端配置
 │   ├── doc/               # 中文文档
 │   │   ├── guide/         # 指南
+│   │   ├── technology/    # 技术拆解
 │   │   ├── settings/      # 设置
 │   │   └── resources/     # 资源
 │   ├── en/                # 英文文档
