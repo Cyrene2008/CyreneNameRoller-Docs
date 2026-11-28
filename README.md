@@ -4,7 +4,7 @@ CyreneNameRoller 官方文档站点，基于 [VuePress](https://vuepress.vuejs.o
 
 ## 📄 许可证
 
-本项目采用 **CC BY-NC-SA 4.0**（署名-非商业性使用-相同方式共享 4.0 国际）许可证。
+文档正文采用 **CC BY-NC-SA 4.0**（署名-非商业性使用-相同方式共享 4.0 国际）许可证。第三方组件保留其各自的署名和条款；文档站会从锁定的指针依赖生成 `/notices/swarm-cursors.txt`，随站点一同分发。
 
 ### 许可证说明
 
@@ -19,6 +19,7 @@ CyreneNameRoller 官方文档站点，基于 [VuePress](https://vuepress.vuejs.o
 ## 🌐 在线文档
 
 - **中文文档**: [https://点名器.昔涟.cn](https://点名器.昔涟.cn)
+- **English**: [点名器.昔涟.cn/en/](https://点名器.昔涟.cn/en/)
 - **GitHub**: [https://github.com/Cyrene2008/CyreneNameRoller-Docs](https://github.com/Cyrene2008/CyreneNameRoller-Docs)
 
 ## 🚀 快速开始
@@ -26,27 +27,27 @@ CyreneNameRoller 官方文档站点，基于 [VuePress](https://vuepress.vuejs.o
 ### 安装依赖
 
 ```bash
-pnpm install
+bun install --frozen-lockfile
 ```
 
 ### 本地开发
 
 ```bash
 # 启动开发服务器
-pnpm docs:dev
+bun run docs:dev
 
-# 或使用热重载
-pnpm docs:dev-clean
+# 需要清理 VuePress 缓存时
+bun run docs:dev-clean
 ```
 
 ### 构建
 
 ```bash
 # 构建生产版本
-pnpm docs:build
+bun run docs:build
 
 # 预览构建结果
-pnpm docs:preview
+bun run docs:preview
 ```
 
 ## 📂 项目结构
@@ -78,6 +79,7 @@ CyreneNameRoller-Docs/
 - [开始使用](docs/doc/guide/start.md)
 - [界面介绍](docs/doc/guide/interface.md)
 - [功能指南](docs/doc/guide/features.md)
+- [发行版、下载与开发版边界](docs/doc/guide/releases.md)
 
 ### 设置（Settings）
 - [基本设置](docs/doc/settings/basic.md)
@@ -120,7 +122,8 @@ CyreneNameRoller-Docs/
 - **VuePress 2.0.0-rc.26**: 静态站点生成器
 - **vuepress-theme-plume 1.0.0-rc.190**: 文档主题
 - **Vite**: 构建工具
-- **pnpm**: 包管理器
+- **Bun 1.3.14**: 包管理器
+- **swarm-cursors-vue**: 可选的客户端指针特效。文档偏好与点名器应用分开保存；指针默认开启，绘制音效默认关闭，系统减少动态时跳过。
 
 ## 📮 反馈与支持
 
@@ -129,7 +132,7 @@ CyreneNameRoller-Docs/
 
 ## 🔗 相关链接
 
-- [CyreneNameRoller 主项目](https://github.com/Cyrene2008/CyreneNameRoller)
+- [CyreneNameRoller 主项目](https://github.com/StarCyrene/CyreneNameRoller)
 - [线上版本](https://web点名器.昔涟.cn)
 - [VuePress 官方文档](https://vuepress.vuejs.org/)
 - [Plume 主题文档](https://theme-plume.vuejs.press/)

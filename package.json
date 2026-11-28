@@ -15,7 +15,6 @@
     "name-roller",
     "random-picker",
     "desktop-app",
-    "electron",
     "tauri",
     "documentation"
   ],
@@ -36,6 +35,7 @@
     "vuepress-theme-plume": "1.0.0-rc.190"
   },
   "dependencies": {
+    "swarm-cursors-vue": "https://codeload.github.com/Cyrene2008/swarm-cursors-vue/tar.gz/1cac10e8470f93d64cbabc4af7882cad1cf3f764",
     "vuepress-plugin-giscus": "2.0.0-alpha.2"
   }
 }

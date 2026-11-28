@@ -1,158 +1,23 @@
 ---
-title: Basic Settings
-description: Basic settings options for Cyrene's Name Roller
+title: Basic settings and appearance
 ---
 
-# Basic Settings
+# Basic settings and appearance
 
-This section introduces all configurable options for Cyrene's Name Roller. All settings are modified in the "Settings" page and take effect immediately.
+## Application language
 
-## Basic Settings
+The published 26.3.0 package has a **Language** setting for the manually maintained Chinese and English interfaces. A separate **Additional language (Beta)** setting offers Japanese, Korean, Traditional Chinese, French, German, Spanish, Russian, Portuguese, Italian and Vietnamese. Select **Native language only** to return to the base language.
 
-### Language Switch
+The beta option sends interface text to Microsoft Edge translation and encrypts cached translations on this device. Roster entries, prizes and records are excluded. Offline, previously translated text is available from cache; unseen text may remain in the base language. A selected language has its own **Clear cache** action. If the controls differ, [check the release you installed](/en/doc/guide/releases).
 
-Switch the interface display language:
+## Projection, themes and performance
 
-- **Chinese**: Default language
-- **English**: English interface
+Open **Appearance** to choose Peach, Windows Fluent or a custom theme, switch between light and dark, and adjust name color, name size or interface scale. For classroom projection, increase the result text first. On slower devices, try turning off blur, shadows or animations individually.
 
-Toggle: Click the language switch to toggle instantly, no restart required. Affects all interface text including menus, buttons, and prompts.
+Use feature settings to adjust the number of people, no-repeat and automatic stop. Check the selected roster before starting a draw. The floating desktop launcher is available in the desktop app; the web page cannot create an always-on-top desktop window.
 
-### Dark Mode
+If your app lists **Pointer effects** and **Drawing sounds** under **Settings → Appearance → Performance**, you can enable them separately. Both start off. The pointer uses the app’s theme color, and only About, Contributors, Announcements and Downloads play the drawing animation. Classroom tools and the lottery do not. These settings were added after the 26.3.0 installer.
 
-Switch between dark/light themes:
+## Documentation preferences
 
-- **Light Mode**: Suitable for daytime or bright environments
-- **Dark Mode**: Suitable for night or low-light environments
-
-Toggle: Click the dark mode switch to toggle instantly.
-
-## Theme & Display
-
-### Name Color Mode
-
-Control the display color of names in picking results:
-
-- **Gradient Mode** (default): Names display with rainbow gradient colors, vibrant and lively
-- **Custom Solid Color**: Use custom color to display names
-
-When "Custom Solid Color" is selected, you can set separate colors for light and dark modes:
-
-- **Light Mode Color**: Customize via color picker
-- **Dark Mode Color**: Customize via color picker
-
-### UI Scaling
-
-Adjust the overall interface size to adapt to different screen resolutions:
-
-- **Available Values**: 75%, 100% (default), 125%, 150%, 175%, 200%
-- **Implementation**: CSS scaling, all interface elements scale proportionally
-
-### Name Font Size
-
-Adjust the display size of names in picking results:
-
-- **Available Values**: 0.75x, 1.0x (default), 1.25x, 1.5x, 1.75x, 2.0x
-- **Only Affects**: The name text size in the picking result area, not other interface elements
-
-## Performance Settings
-
-The following settings optimize runtime smoothness on low-performance devices:
-
-### Acrylic Blur
-
-Control the frosted glass blur effect on the interface background:
-
-- **On**: Interface background displays Windows 11 style acrylic blur effect
-- **Off**: Disable blur effect to improve smoothness on low-performance devices
-
-### Shadow Effects
-
-Control shadows on cards and buttons:
-
-- **On**: Interface elements display shadow effects, enhancing depth
-- **Off**: Disable shadow effects to reduce rendering load
-
-### Transition Animations
-
-Control page switching and element transition animations:
-
-- **On**: Page switching displays slide transition animations
-- **Off**: Disable transition animations, pages switch directly, improving response speed
-
-## Data Management
-
-### Enable Data Statistics
-
-Control whether to record extraction statistics:
-
-- **On** (default): Automatically record pick counts and probability distribution
-- **Off**: Stop recording statistics, existing statistics are preserved but no longer updated
-- **While fairness is enabled**: Statistics are part of the algorithm state, so the app enables and locks this switch. Disable fairness first if you need to turn statistics off.
-
-### Data Operation Password
-
-Set a password to protect sensitive data operations:
-
-- **Protected Operations**: Data export, data import, clear records, clear all data
-- **Encryption Method**: Password stored as SHA-256 hash, irreversible
-- **Three Modes**:
-  - **Set Password**: Set password for the first time
-  - **Change Password**: Verify old password first, then set new password
-  - **Verify Password**: Verify when performing protected operations
-
-### Data Export
-
-Export all data as a `.cyrene` file (JSON format):
-
-- **Contains**: Settings, lists, statistics, records, balance algorithm configuration, password hash
-- **Requires password verification**
-
-### Data Import
-
-Import data from a `.cyrene` file:
-
-- **Warning**: Import will overwrite all current data
-- **Requires password verification**
-- **Manual restart required after import**
-
-### Clear Records
-
-Clear all extraction records:
-
-- **Requires password verification**
-- **Does not affect** lists and statistics
-
-### Clear All
-
-Clear all data and restore default settings:
-
-- **Requires password verification**
-- **Irreversible**, please confirm before operation
-
-## Balance Algorithm
-
-### Enable Balance Algorithm
-
-Control the fairness of random picking:
-
-- **On**: Use `cyrenenameroller-balance/v3` with a fixed absolute soft-gap target of 2 and adjust the next-pick probability from historical counts
-- **Off**: Completely random picking, same probability each time
-
-### Fixed Fairness Rules
-
-Fairness parameters are not user-editable, preventing accidental or intentional settings from destabilizing results:
-
-- **Absolute gap 2**: The long-run target is a difference of about 2 picks between the highest and lowest counts, not a percentage difference
-- **Soft target**: Every candidate always keeps non-zero probability, so the gap may briefly exceed 2 before negative feedback restores it
-- **Multi-pick mode**: With or without replacement, every selected person updates temporary counts before the next probability calculation
-- **Probability guards**: Cap a candidate's current single-pick probability and keep boundary penalties moderate to avoid near-certain or near-excluded outcomes
-- **Statistics Display**: The statistics page displays both "Original Probability" and "Balanced Probability" columns
-
-### Desktop Updates
-
-When Settings finds a new release, Electron and Tauri download it through their native layer into the system temporary directory. The app validates the official release URL, expected size, and Windows EXE header before launching the installer and exiting. The browser version continues to use the download page or an external release link.
-
-## Update Log
-
-The bottom of the settings page displays the application's version update history, loaded from the `up.json` file.
+Use **Documentation appearance settings** next to the theme switch; open the navigation menu first on smaller screens. The themed pointer and drawing sounds are saved independently in this browser and the pointer starts on while sound starts off. With the pointer enabled, the ordinary arrow follows the document theme; text inputs keep the native text cursor. Reduced motion skips the effect. Sounds apply only to an actual draw. These settings do not change the NameRoller application.

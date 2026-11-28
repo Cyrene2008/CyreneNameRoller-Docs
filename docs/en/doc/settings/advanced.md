@@ -1,130 +1,21 @@
 ---
-title: Advanced Settings
-description: Advanced settings and technical details for Cyrene's Name Roller
+title: Lists, storage and backups
 ---
 
-# Advanced Settings
+# Lists, storage and backups
 
-## Data Storage Architecture
+## Move one class
 
-The application automatically selects the storage method based on the runtime environment:
+Export the roster as CSV or JSON in list management. To preserve member identities and group links, keep the full application export and import it on the target device. Try a small test list and check its member count and groups first: a plain text file with one name per line is not an exported CSV. Prize lists also use CSV/JSON, but belong in prize management rather than student lists.
 
-### Tauri Version
+## Back up or restore everything
 
-Data is stored as independent JSON files under the Tauri app-data directory's `data/` subdirectory and is read and written through the Rust backend. This is not the installation directory. Storage keys include:
+1. Open **Settings → Data** and set a data-operation password. Full export, import and clear actions require it.
+2. On the source device, export the data and copy the backup somewhere safe. If the destination already holds data, export that data before restoring.
+3. Choose **Import** on the destination and check the warning before confirming. A full restore replaces the current dataset rather than appending to it. Check the active roster, groups, past draws and prize stock afterwards.
 
-- `settings`: User settings
-- `lists`: List data
-- `currentListId`: Currently selected list ID
-- `statistics`: Statistics data
-- `records`: Extraction records
-- `balance`: Balance algorithm configuration
-- `password`: Password hash
-- `cardTrayHistory`: Card flip tray history
-- `cardUsedNames`: Card flip used names
-- `cardSettings`: Card flip settings
+Tauri stores data in the system application-data directory. The web app uses browser-local storage for the current site. Clearing site data, changing profiles or switching domains can make a roster disappear from view. An installer or translation cache is not a roster backup.
 
-### Electron Version
+## Extensions and records
 
-Uses the `electron-store` package for data persistence, stored in the user data directory.
-
-### Browser Version (Online)
-
-Uses `localStorage` for data storage, saved in the browser locally.
-
-## List Management Advanced Features
-
-### Whitelist Mechanism
-
-The system has a built-in non-editable whitelist:
-
-- **Content**: `Again!` (English) / `再来一次` (Chinese)
-- **Purpose**: Whitelist members are protected from batch deletion
-- **Display**: Shown with special markers in the list management page
-
-### List Import/Export
-
-#### List Export
-
-- **Format**: `.json` file
-- **Content**: Single list data (name + member list)
-- **Location**: List management page
-- **No password verification required**
-
-#### List Import
-
-- **Format**: `.json` file
-- **Location**: List management page
-- **No password verification required**
-- **Note**: Import adds as a new list, does not affect existing lists
-
-## Card Flip Advanced Configuration
-
-### Card Count
-
-Configurable number of cards in card flip mode, affecting the number of cards dealt each time.
-
-### Quick Draw Count
-
-Configuration for the number of picks in the one-click multiple function.
-
-### Tray History Persistence
-
-Card flip mode's tray history and used names are automatically persisted, allowing recovery of the previous state after closing and reopening the application.
-
-## Balance Algorithm Technical Details
-
-### Algorithm Principle
-
-The current algorithm identifier is `cyrenenameroller-balance/v3`, with a stable module path at `src/utils/cyrene-balance.js`. It works through the following steps:
-
-1. **Expected-count error**: Compare each regular member's actual count with the current average expected count
-2. **Adaptive negative feedback**: Raise weights below expectation and lower weights above expectation, with stronger recovery as the current gap grows
-3. **Project the next state**: Simulate the absolute gap after selecting each candidate and apply a moderate penalty when moving beyond target 2
-4. **Probability guards**: Keep every probability above zero and cap a single candidate at 30% when at least four candidates remain
-5. **Secure randomness**: Prefer Web Crypto before performing weighted selection
-
-### Fairness Boundary
-
-- Absolute gap `2` is a fixed soft target for classroom use, not a hard mathematical upper bound
-- A strict never-above-2 guarantee would require setting some candidates to zero probability, conflicting with the requirement that everyone always has a chance
-- In seeded simulations, 13 candidates over 100,000 picks finish with a gap of 1-2, while transient states can briefly be higher
-- Users can only enable or disable fairness; sensitivity, curves, ratios, and gap targets are not editable
-
-### Multi-Pick State Updates
-
-- **With replacement**: The requested count is not limited by list size. Temporary counts update after every position, so a repeated candidate already reflects the previous result.
-- **Without replacement**: The count is limited to available candidates. Each pick updates temporary counts, is removed from the current batch pool, and triggers a fresh calculation for the remaining candidates.
-
-## Data Operation Security
-
-### Password Protection Mechanism
-
-- **Hash Algorithm**: SHA-256
-- **Storage Method**: Only stores hash value, not plaintext password
-- **Protected Scope**: Data export, data import, clear records, clear all
-- **Not Protected**: List editing, settings modification, daily use
-
-### Data Import Notes
-
-- Import will **overwrite** all current data
-- Manual **restart** required after import
-- Recommended to export current data as backup before importing
-
-## Performance Optimization Tips
-
-### Low-Performance Devices
-
-On low-performance devices, it is recommended to disable the following effects for smoother operation:
-
-- Acrylic blur effect
-- Shadow effects
-- Transition animations
-
-### Large Lists
-
-When a list contains many members:
-
-- Balance algorithm computation time increases accordingly
-- Statistics page rendering may slow down
-- Recommended to keep the number of members per list reasonable
+Use plugin management to install, enable or disable `.cnrp` packages. Custom modes ask the host to draw; a plugin can read permitted snapshots but cannot specify a winner or rewrite past records. Prize inventory is separate from classroom draw history. See the [official plugin template](https://github.com/Cyrene2008/CyreneNameRoller-Plugin-Template) for permission and example details.

@@ -1,8 +1,12 @@
 import { defineClientConfig } from 'vuepress/client'
+import { setupDocEffects } from './theme/docEffects'
 import './theme/styles/custom.css'
 
 export default defineClientConfig({
-  enhance({ app }) {
-    // 可以在这里注册全局组件
+  enhance({ router }) {
+    if (typeof window !== 'undefined') {
+      const dispose = setupDocEffects(router)
+      if (import.meta.hot) import.meta.hot.dispose(dispose)
+    }
   },
 })
