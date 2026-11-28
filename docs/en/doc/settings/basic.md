@@ -16,7 +16,7 @@ Open **Appearance** to choose Peach, Windows Fluent or a custom theme, switch be
 
 Use feature settings to adjust the number of people, no-repeat and automatic stop. Check the selected roster before starting a draw. The floating desktop launcher is available in the desktop app; the web page cannot create an always-on-top desktop window.
 
-If your app lists **Pointer effects** and **Drawing sounds** under **Settings → Appearance → Performance**, you can enable them separately. Both start off. The pointer uses the app’s theme color, and only About, Contributors, Announcements and Downloads play the drawing animation. Classroom tools and the lottery do not. These settings were added after the 26.3.0 installer.
+If your app lists **Pointer effects** and **Drawing sounds** under **Settings → Appearance → Performance**, you can enable them separately. Both start off. With effects on, the mouse arrow uses the app’s theme color. The first page draws after the splash screen closes. Moving to a main page such as Roller, Lottery or Settings also plays the effect. The floating launcher skips it, as do touch input, disabled transitions and the system’s reduced-motion setting. These are [changes since the 26.3.0 installer](/en/doc/guide/releases).
 
 ## Documentation preferences
 
